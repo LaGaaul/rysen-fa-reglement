@@ -1,1 +1,0 @@
-# rysen-fa-reglement
