@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rysen FA — Règlement illégal v4.0</title>
+<style>
+:root{--bg:#f7f5f2;--card:#fff;--tx:#1d1b1a;--mu:#6b6560;--ac:#b3262e;--bd:#e4dfd9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141211;--card:#1e1b1a;--tx:#ece8e4;--mu:#a29a93;--ac:#ef6b72;--bd:#322d2b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141211;--card:#1e1b1a;--tx:#ece8e4;--mu:#a29a93;--ac:#ef6b72;--bd:#322d2b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:780px;margin:0 auto;padding:24px 18px 60px}
+h1{font-size:2.2rem;margin:.2em 0;letter-spacing:.02em}
+h1 span{color:var(--ac)}
+.sub{color:var(--mu);margin:0 0 20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0}
+.stats div{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:12px;text-align:center}
+.stats b{display:block;font-size:1.5rem;color:var(--ac)}
+.stats small{color:var(--mu)}
+nav{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:12px 16px;margin:20px 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.9rem}
+a{color:var(--ac);text-decoration:none}
+h2{margin:2.2em 0 .4em;font-size:1.3rem;border-bottom:2px solid var(--ac);padding-bottom:6px}
+h3{margin:1.6em 0 .3em;font-size:1.05rem}
+h4{margin:1.1em 0 .2em;font-size:.95rem;color:var(--mu)}
+p{margin:.5em 0}
+ul{margin:.4em 0;padding-left:1.2em}
+li{margin:.15em 0}
+.box{background:var(--card);border:1px solid var(--bd);border-left:4px solid var(--ac);border-radius:8px;padding:8px 14px;margin:10px 0;font-weight:600}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card)}
+td,th{border:1px solid var(--bd);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--bd)}
+.sig p{border-bottom:1px dashed var(--mu);padding:8px 0}
+footer{color:var(--mu);font-size:.85rem;margin-top:40px;text-align:center}
+</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600&display=swap"><style>
+:root{color-scheme:dark}
+body{position:relative;font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff;background:linear-gradient(180deg,#140633 0%,#3d1263 30%,#8e1b72 60%,#d63a63 85%,#ff7a3c 100%) no-repeat;min-height:100vh}
+body::before{content:"";position:absolute;top:0;left:0;right:0;height:560px;background:radial-gradient(ellipse 60% 100% at 50% 0,rgba(255,140,60,.5),rgba(255,61,129,.18) 55%,transparent 75%);pointer-events:none}
+main{position:relative;z-index:1}
+h1,h2{font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.04em;font-weight:400}
+h1{font-size:clamp(2.6rem,10vw,4.6rem);line-height:1.05;margin:.15em 0;background:linear-gradient(90deg,#ff3d81,#ffb43c);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 4px 18px rgba(255,61,129,.45))}
+h1 span{color:inherit;-webkit-text-fill-color:inherit}
+.sub{color:rgba(255,255,255,.75);text-transform:uppercase;letter-spacing:.14em;font-size:.8rem}
+h2{color:#fff;font-size:1.7rem;border-bottom:3px solid;border-image:linear-gradient(90deg,#ff3d81,#ffb43c,transparent) 1;padding-bottom:8px;text-shadow:0 2px 14px rgba(0,0,0,.4)}
+h3{color:#ffd0e2;text-transform:uppercase;letter-spacing:.06em;font-size:.95rem}
+h4{color:rgba(255,255,255,.75)}
+p{color:rgba(255,255,255,.93);text-shadow:0 1px 8px rgba(0,0,0,.45)}
+nav{background:none;border:0;padding:0;gap:8px}
+nav a{color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:5px 14px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);font-size:.8rem;transition:background .2s}
+nav a:hover{background:rgba(255,61,129,.4)}
+ul{list-style:none;padding:0}
+li{position:relative;margin:9px 0;padding:11px 16px 11px 38px;background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.3);border-radius:16px;-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);box-shadow:0 8px 28px rgba(20,0,40,.3),inset 0 1px 0 rgba(255,255,255,.4);text-shadow:0 1px 8px rgba(0,0,0,.45)}
+li::before{content:"";position:absolute;left:15px;top:1.2em;width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,#ff3d81,#ffb43c);box-shadow:0 0 10px #ff3d81}
+.box{background:linear-gradient(135deg,rgba(255,61,129,.35),rgba(255,180,60,.25));border:1px solid rgba(255,255,255,.4);border-left:1px solid rgba(255,255,255,.4);border-radius:16px;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);text-transform:uppercase;letter-spacing:.1em;text-align:center;box-shadow:0 8px 28px rgba(20,0,40,.3),inset 0 1px 0 rgba(255,255,255,.4)}
+.tw{background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.3);border-radius:16px;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 8px 28px rgba(20,0,40,.3),inset 0 1px 0 rgba(255,255,255,.4)}
+table{background:transparent}
+td,th{border:0;border-bottom:1px solid rgba(255,255,255,.18);text-shadow:0 1px 8px rgba(0,0,0,.4)}
+th{background:rgba(255,255,255,.14);text-transform:uppercase;letter-spacing:.06em;font-size:.8rem}
+tr:last-child td{border-bottom:0}
+.sig p{border-bottom:1px dashed rgba(255,255,255,.5)}
+footer{color:rgba(255,255,255,.8)}
+</style><style>
+.fx{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.fx svg{position:absolute;fill:#12062c}
+.stars{position:absolute;top:0;left:0;width:2px;height:2px;border-radius:50%;background:#fff;box-shadow:12vw 8vh #fff,28vw 3vh #fff,41vw 14vh #fff,57vw 6vh #fff,73vw 11vh #fff,88vw 4vh #fff,94vw 17vh #fff,6vw 20vh #fff,64vw 22vh #fff;animation:tw 3s ease-in-out infinite alternate}
+.palm{bottom:-10px;width:clamp(90px,16vw,170px);opacity:.7;transform-origin:50% 100%}
+.palm.l{left:-14px;animation:sway 5s ease-in-out infinite alternate}
+.palm.r{right:-14px;animation:swayr 6.5s ease-in-out -2s infinite alternate}
+.car{bottom:10px;left:0;width:110px;filter:drop-shadow(0 4px 10px #ff3d81);animation:drive 16s linear infinite}
+.car circle{fill:#0d0320;stroke:#ff7aa8;stroke-width:1.5}
+.car .tl{fill:#ff2b4d;filter:drop-shadow(0 0 4px #ff2b4d)}
+.heli{top:7%;right:0;width:110px;fill:#0f0526;animation:fly 26s linear infinite,bob 2s ease-in-out infinite alternate}
+.heli .rotor{transform-box:fill-box;transform-origin:center;animation:spin .12s linear infinite alternate}
+.heli .bl{fill:#ff2b4d;animation:blink 1s steps(2) infinite}
+.wanted{font-size:1.5rem;letter-spacing:.2em;margin:2px 0 14px}
+.wanted span{display:inline-block;color:#ffd23c;text-shadow:0 0 10px currentColor;animation:wl 1.6s ease-in-out infinite}
+.wanted span:nth-child(2){animation-delay:.15s}.wanted span:nth-child(3){animation-delay:.3s}.wanted span:nth-child(4){animation-delay:.45s}.wanted span:nth-child(5){animation-delay:.6s}
+h1{background-size:200% 100%;animation:hue 6s linear infinite alternate}
+body::before{animation:pulse 5s ease-in-out infinite alternate}
+li{transition:transform .25s,box-shadow .25s}
+li:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(255,61,129,.35),inset 0 1px 0 rgba(255,255,255,.5)}
+@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes swayr{from{transform:scaleX(-1) rotate(-3deg)}to{transform:scaleX(-1) rotate(3deg)}}
+@keyframes drive{from{transform:translateX(-140px)}to{transform:translateX(calc(100vw + 40px))}}
+@keyframes fly{from{transform:translateX(140px)}to{transform:translateX(calc(-100vw - 40px))}}
+@keyframes bob{from{margin-top:0}to{margin-top:10px}}
+@keyframes spin{from{transform:scaleX(1)}to{transform:scaleX(.25)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes tw{from{opacity:.25}to{opacity:1}}
+@keyframes wl{0%,100%{color:#ffd23c;opacity:1}50%{color:#4d8dff;opacity:.5}}
+@keyframes hue{to{background-position:100% 0}}
+@keyframes pulse{from{opacity:.7}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.fx *,h1,body::before,.wanted span,li{animation:none!important;transition:none!important}.car,.heli{display:none}}
+</style><style>
+body{background:linear-gradient(180deg,#12010a 0%,#3a0412 30%,#7a0a20 60%,#c4122e 85%,#ff5a1f 100%) no-repeat}
+body::before{background:radial-gradient(ellipse 60% 100% at 50% 0,rgba(255,90,31,.55),rgba(209,18,47,.25) 55%,transparent 75%)}
+h1{background-image:linear-gradient(90deg,#ff2e4d,#ff7a1a,#ffc14a,#ff2e4d);filter:drop-shadow(0 4px 20px rgba(255,46,77,.55))}
+h2{border-image:linear-gradient(90deg,#d1122f,#ff7a1a,transparent) 1}
+h3{color:#ffc2cb}
+nav a{border-color:rgba(255,150,160,.4)}
+nav a:hover{background:rgba(209,18,47,.55)}
+li{background:linear-gradient(135deg,rgba(255,255,255,.17),rgba(255,46,77,.1));border-color:rgba(255,150,160,.38);box-shadow:0 8px 28px rgba(40,0,10,.38),inset 0 1px 0 rgba(255,255,255,.4)}
+li::before{background:linear-gradient(135deg,#ff2e4d,#ffa11a);box-shadow:0 0 10px #ff2e4d}
+li:hover{box-shadow:0 14px 34px rgba(255,46,77,.45),inset 0 1px 0 rgba(255,255,255,.5)}
+.box{background:linear-gradient(135deg,rgba(209,18,47,.5),rgba(255,122,26,.3));border-color:rgba(255,170,170,.45)}
+.tw{background:linear-gradient(135deg,rgba(255,255,255,.17),rgba(255,46,77,.1));border-color:rgba(255,150,160,.38)}
+th{background:rgba(209,18,47,.35)}
+.palm,.car,.heli,.stars{display:none}
+.phx{position:absolute;top:16%;left:50%;width:min(360px,76vw);opacity:.4;filter:drop-shadow(0 0 28px #ff5a1f);animation:float 4s ease-in-out infinite alternate}
+.phx path,.phx ellipse,.phx circle{fill:url(#phx)}
+.phx .wl{transform-origin:100px 62px;animation:flapl 1.1s ease-in-out infinite alternate}
+.phx .wr{transform-origin:100px 62px;animation:flapr 1.1s ease-in-out infinite alternate}
+.em{position:absolute;bottom:-12px;left:var(--x);width:var(--z);height:var(--z);border-radius:50%;background:radial-gradient(#ffd27a,#ff5a1f 60%,transparent);box-shadow:0 0 8px #ff5a1f;opacity:0;animation:rise var(--d) linear var(--s) infinite}
+@keyframes float{from{transform:translate(-50%,0)}to{transform:translate(-50%,-22px)}}
+@keyframes flapl{from{transform:rotate(14deg)}to{transform:rotate(-16deg)}}
+@keyframes flapr{from{transform:rotate(-14deg)}to{transform:rotate(16deg)}}
+@keyframes rise{0%{transform:translate(0,0) scale(1);opacity:0}10%{opacity:1}100%{transform:translate(34px,-105vh) scale(.3);opacity:0}}
+@keyframes wl{0%,100%{color:#ffc14a;opacity:1}50%{color:#ff2e4d;opacity:.5}}
+@media(prefers-reduced-motion:reduce){.phx *,.phx{animation:none!important}.em{display:none}}
+details.sec{margin:18px 0}
+details.sec>summary{cursor:pointer;list-style:none;font-family:Anton,Impact,'Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.04em;font-size:1.4rem;padding:14px 18px;border-radius:16px;background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(209,18,47,.25));border:1px solid rgba(255,150,160,.4);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 8px 28px rgba(40,0,10,.38),inset 0 1px 0 rgba(255,255,255,.4);display:flex;justify-content:space-between;align-items:center;text-shadow:0 2px 14px rgba(0,0,0,.4)}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::after{content:'+';color:#ffc14a;font-size:1.6rem}
+details.sec[open]>summary::after{content:'−'}
+.sb{padding:4px 2px 0}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.bar input{flex:1 1 220px;padding:10px 14px;border-radius:99px;border:1px solid rgba(255,150,160,.4);background:rgba(255,255,255,.12);color:#fff;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);font:inherit}
+.bar input::placeholder{color:rgba(255,255,255,.65)}
+.bar button{padding:10px 16px;border-radius:99px;border:1px solid rgba(255,150,160,.4);background:rgba(209,18,47,.45);color:#fff;font:inherit;cursor:pointer}
+.hid{display:none!important}
+.box::before{content:'⚠ '}
+p.note,p.warn{padding:10px 16px;border-radius:14px;border:1px solid rgba(255,150,160,.38);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+p.note{background:rgba(255,255,255,.1)}
+p.warn{background:rgba(209,18,47,.38)}
+p.note::before,p.warn::before{font-weight:600;color:#ffc14a}
+p.note::before{content:'Note — '}
+p.warn::before{content:'⚠ Avertissement — '}
+</style></head><body><div class='fx'>
+<svg class='phx' viewBox='0 0 200 160'><defs><linearGradient id='phx' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd27a'/><stop offset='.45' stop-color='#ff5a1f'/><stop offset='1' stop-color='#a10a24'/></linearGradient></defs><path class='wl' d='M100 64C72 34 34 22 4 32C26 36 34 42 40 50C24 50 14 56 8 64C34 60 48 64 56 72C40 76 34 84 32 92C60 84 82 78 100 74Z'/><path class='wr' d='M100 64C128 34 166 22 196 32C174 36 166 42 160 50C176 50 186 56 192 64C166 60 152 64 144 72C160 76 166 84 168 92C140 84 118 78 100 74Z'/><ellipse cx='100' cy='80' rx='12' ry='26'/><circle cx='100' cy='46' r='9'/><path d='M95 40C92 28 98 22 100 12C102 22 108 28 105 40Z'/><path d='M100 100C85 120 80 135 68 142C92 134 98 118 100 100Z'/><path d='M100 100C115 120 120 135 132 142C108 134 102 118 100 100Z'/><path d='M100 100C95 125 100 142 100 154C105 142 105 125 100 100Z'/></svg>
+<i class='em' style='--x:4vw;--d:8s;--s:-1s;--z:5px'></i><i class='em' style='--x:11vw;--d:10s;--s:-6s;--z:7px'></i><i class='em' style='--x:19vw;--d:7s;--s:-3s;--z:4px'></i><i class='em' style='--x:27vw;--d:11s;--s:-8s;--z:8px'></i><i class='em' style='--x:34vw;--d:9s;--s:-2s;--z:5px'></i><i class='em' style='--x:42vw;--d:8s;--s:-5s;--z:6px'></i><i class='em' style='--x:50vw;--d:12s;--s:-9s;--z:9px'></i><i class='em' style='--x:58vw;--d:7s;--s:-4s;--z:4px'></i><i class='em' style='--x:66vw;--d:10s;--s:-7s;--z:7px'></i><i class='em' style='--x:73vw;--d:9s;--s:-1s;--z:5px'></i><i class='em' style='--x:81vw;--d:11s;--s:-6s;--z:8px'></i><i class='em' style='--x:88vw;--d:8s;--s:-3s;--z:6px'></i><i class='em' style='--x:94vw;--d:10s;--s:-8s;--z:5px'></i><i class='em' style='--x:47vw;--d:13s;--s:-10s;--z:6px'></i>
+<svg class='palm l' viewBox='0 0 120 260'><path d='M58 260C56 200 62 140 66 90L72 90C70 140 66 200 70 260Z'/><path d='M68 90C40 60 10 70 0 95C25 78 45 80 68 90Z'/><path d='M68 90C90 55 120 60 120 85C100 72 85 78 68 90Z'/><path d='M68 90C50 40 25 30 10 40C35 45 52 60 68 90Z'/><path d='M68 90C85 38 110 28 118 40C95 45 82 60 68 90Z'/><path d='M68 90C66 60 70 35 80 20C76 45 72 65 68 90Z'/></svg>
+<svg class='palm r' viewBox='0 0 120 260'><path d='M58 260C56 200 62 140 66 90L72 90C70 140 66 200 70 260Z'/><path d='M68 90C40 60 10 70 0 95C25 78 45 80 68 90Z'/><path d='M68 90C90 55 120 60 120 85C100 72 85 78 68 90Z'/><path d='M68 90C50 40 25 30 10 40C35 45 52 60 68 90Z'/><path d='M68 90C85 38 110 28 118 40C95 45 82 60 68 90Z'/><path d='M68 90C66 60 70 35 80 20C76 45 72 65 68 90Z'/></svg>
+<svg class='heli' viewBox='0 0 120 50'><ellipse cx='56' cy='28' rx='26' ry='12'/><path d='M80 26L116 21L116 28L80 32Z'/><rect x='54' y='13' width='4' height='7'/><rect class='rotor' x='8' y='9' width='96' height='3' rx='1.5'/><rect x='34' y='43' width='46' height='2' rx='1'/><circle class='bl' cx='116' cy='24' r='2.5'/></svg>
+<svg class='car' viewBox='0 0 120 40'><path d='M3 29L8 22Q14 17 30 15L46 7Q68 3 86 11L106 16Q118 20 117 29Z'/><circle cx='28' cy='30' r='8'/><circle cx='92' cy='30' r='8'/><rect class='tl' x='1' y='22' width='5' height='4' rx='1'/></svg></div><main>
+<p class="sub">RYSEN FA • VERSION 4.0 • 30 NOVEMBRE 2026</p>
+<h1>Règlement <span>illégal</span></h1>
+<div class='wanted'><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+<nav><a href='#p1'>Esprit</a><a href='#p2'>Groupes</a><a href='#p3'>QG</a><a href='#p4'>Sommations</a><a href='#p5'>Loot</a><a href='#p6'>Points illégaux</a><a href='#p7'>Braquages</a><a href='#p8'>Combat</a><a href='#p9'>Guerres</a><a href='#p10'>Armes & drogue</a><a href='#p11'>Police</a><a href='#p12'>Convois</a><a href='#p13'>Sanctions</a><a href='#annexe'>Charte</a></nav>
+
+<h2 id='p1'>1 — Esprit & définitions</h2>
+<h3>Définitions</h3>
+<ul><li><b>Gang :</b> groupe affilié à la culture des rues.</li><li><b>Organisation :</b> structure criminelle organisée, avec hiérarchie et business.</li><li>Les noms de groupe qui copient un groupe illégal réel sont interdits.</li></ul>
+<h3>État d’esprit attendu</h3>
+<ul><li>Le RolePlay prime sur tout : actions cohérentes, réalistes et réfléchies.</li><li>La parole et la scène passent avant le gunfight.</li><li>Le troll, le freekill et le freepunch sont interdits.</li><li>Aucune toxicité ni provocation HRP. Les scènes en cours et les décisions du staff sont respectées.</li></ul>
+<h3>Interdits techniques</h3>
+<ul><li>Le usebug PASSOUT en véhicule et tout logiciel malveillant sont interdits.</li><li>Les armes jugées abusives par la direction sont interdites dans l’illégal (liste communiquée par le staff).</li><li>Une POV / un REC est obligatoire en cas de litige. Tout refus entraîne un ban ou un wipe.</li></ul>
+<h3>Règles de conduite RP</h3>
+<ul><li>Un téléphone volé est rendu à son propriétaire à la fin de la scène.</li><li>Il est interdit de donner gratuitement des informations illégales (positions, drogues…) : on les vend ou on obtient un compromis. Tu peux missionner des groupes pour tester leurs capacités avant de les transmettre.</li><li>Séquestrer un joueur hors RP (sans scène construite pour lui) plus d’1h est interdit, sauf accord du staff.</li><li>Tout groupe respecte la liste de véhicules en vigueur.</li></ul>
+
+<h2 id='p2'>2 — Groupes officiels</h2>
+<h3>Création</h3>
+<ul><li>Lire l’intégralité du règlement et avoir de l’expérience en tant que lead.</li><li>Préparer un dossier complet : présentation, expérience du lead, localisation, tenues, véhicules, lexique, objectifs, vision du RP, liste des membres avec ID Discord.</li><li>Se proclamer gang ou organisation, ou créer des personnages de groupe, sans validation du projet est strictement interdit. Une fois prêt, ouvre un ticket.</li><li>Après validation, un staff référent (le référent illégal) est attribué au groupe. Sa dotation de départ est fixée par le staff.</li></ul>
+<h3>Effectifs</h3>
+<div class='box'>15 membres maximum</div>
+<ul><li>Une organisation ou un gang ne peut pas dépasser 15 membres, chef et responsables compris.</li><li>Les membres temporaires et les groupes secondaires ne servent pas à contourner cette limite.</li><li>Le Discord du groupe ne contient que ses membres, le staff et les anciens Mort RP.</li></ul>
+<h3>Identité</h3>
+<ul><li>Les membres se revendiquent obligatoirement lors d’actions illégales. Mentir sur son appartenance est interdit.</li><li>Les gangs portent leurs couleurs en toute circonstance.</li><li>Nom, apparence, vocabulaire et origine du personnage doivent coller à la culture du groupe. Une incohérence peut mener à un wipe ou à la suppression du projet, sans avertissement.</li><li>Les véhicules reflètent l’identité du groupe : évite les véhicules génériques portés en permanence. Les véhicules boutique sont tolérés avec modération.</li><li>Plans mules limités aux Vans, Industriels et Commerciaux.</li></ul>
+<h3>Fonctionnement</h3>
+<ul><li>Un groupe officiel accède à des business exclusifs : reste joignable et disponible en RP. Bloquer l’accès à tes activités sans raison RP est interdit.</li><li>Kicker un membre sans raison valable est interdit (par exemple parce qu’il était là pour farmer).</li><li>En cas de souci avec un groupe adverse, discute d’abord via le Discord illégal, puis le staff peut intervenir. Seuls le lead et le co-lead peuvent se plaindre dans leur ticket.</li></ul>
+<h3>Alliances</h3>
+<ul><li>Gang et organisation ne s’allient pas, sauf exceptions : une organisation peut missionner un gang, un gang peut missionner une organisation.</li><li>Un groupe peut en missionner un autre pour une action à laquelle il ne participe en aucun cas.</li><li>Il est interdit d’être plus de 2 groupes contre un même groupe.</li><li>Les alliances importantes sont déclarées au référent illégal.</li></ul>
+<p class='note'>Si une organisation missionne un gang, le gang agit seul. Les deux ne sont jamais ensemble face au groupe ciblé.</p>
+
+<h2 id='p3'>3 — QG & territoires</h2>
+<ul><li>Camper un QG est interdit : reste à environ 1 km (une moto en mouvement peut guetter à environ 200 m).</li><li>Le retour QG en scène est interdit.</li><li>Les transactions (drogues, armes, matériaux…) se font à plus d’1 km d’un QG.</li><li>Une descente dans le QG d’un groupe officiel demande l’accord du staff via ticket. Privilégie le dialogue avant tout gunfight.</li><li>Les territoires officiels sont reconnus par le staff. Les zones neutres sont respectées.</li><li>Pour revendiquer le territoire ou le business d’un ennemi, les deux camps s’accordent sur le déroulé de l’attaque. Le perdant ne peut plus l’attaquer pendant 7 jours.</li><li>Il est interdit de tirer pendant un rendez-vous. Après un rendez-vous, attends 5 minutes avant de poursuivre l’autre groupe (seul le retour vers ta base est autorisé).</li></ul>
+
+<h2 id='p4'>4 — Sommations & No Fear</h2>
+<p>Ces règles valent pour tous : groupes officiels comme indépendants.</p>
+<h3>Les 3 sommations</h3>
+<ul><li>Avant tout gunfight, adresse 3 sommations distinctes à ta cible.</li><li>Elles sont espacées d’environ 5 secondes et annoncées à l’oral.</li></ul>
+<h3>Refus de coopérer</h3>
+<ul><li>Si le joueur braqué refuse de lever les mains malgré les 3 sommations, ce n’est plus un freekill : tu peux l’abattre, et il est passible d’un report pour No Fear RP.</li><li>Seul face à 3 personnes ou plus qui te braquent, refuser de lever les mains est automatiquement du No Fear RP.</li></ul>
+<h3>Braquage en véhicule</h3>
+<ul><li>À l’arrêt : tu coopères. En cas de refus, les assaillants tirent uniquement dans les pneus.</li><li>En mouvement : tu peux fuir légitimement.</li></ul>
+<h3>No Fear spécifiques</h3>
+<ul><li><b>Police :</b> ouvrir le feu sur les forces de l’ordre sans raison RP valable est interdit.</li><li><b>Staff :</b> aucune violence envers un membre du staff en service.</li></ul>
+<p class='warn'>Tout freekill est sanctionné très lourdement, sans tolérance.</p>
+
+<h2 id='p5'>5 — Loot & vol</h2>
+<ul><li>Il est interdit de voler plus de 50 % de l’argent (propre ou sale) ou d’une cargaison de farm, et toujours avec une raison RP valable.</li><li>Le loot sans raison RP est autorisé uniquement sur les points illégaux (blanchiment, récolte et traitement, darknet).</li><li>Le coffre d’un véhicule abandonné (hors zone safe) peut être vidé et n’est jamais remboursé. Looter le coffre d’un véhicule occupé est du freeloot.</li><li>Le vol d’armes, de sacs et de kevlars est interdit.</li><li>Il est interdit de voler le matériel des services publics ou de la police.</li><li>Il est interdit de forcer quelqu’un à retirer de l’argent (ATM, banque, coffre, appartement).</li><li>L’arnaque est une forme de vol : interdite, notamment par transaction bancaire.</li><li>Tu ne peux pas looter un joueur en prétextant revendiquer une zone dont tu n’es pas propriétaire.</li></ul>
+
+<h2 id='p6'>6 — Points illégaux & récolte</h2>
+<h3>Principe</h3>
+<ul><li>Sur une zone illégale (matières premières, laboratoire, darknet…), tu es exposé aux risques RP : tu peux être braqué, voire dépouillé, uniquement si tu as été vu en train d’utiliser le point.</li><li>Les 3 sommations restent obligatoires avant tout tir.</li><li>Les groupes officiels n’interviennent pas sur les points des indépendants : farm, braquage, surveillance, racket et recrutement y sont interdits.</li></ul>
+<h3>Points chauds</h3>
+<ul><li>Tout joueur présent est averti des risques au moins une fois avant de pouvoir être éliminé.</li><li>Les véhicules blindés sont interdits sur les points chauds. Le farm en véhicule est interdit.</li><li>Tirer depuis une autoroute est interdit, sauf si elle est bloquée au préalable.</li><li>Loot limité à 50 % (drogues, argent, munitions, nourriture), loot d’armes interdit. Freekill et drive-by interdits.</li><li>Braquer, tirer ou camper aux abords d’un EMS est interdit.</li><li>Vente de drogue : moto, buggy, quad, vélo et supersportives sont interdits. Les cargaisons passent par rendez-vous et scènes RP.</li></ul>
+<h3>Points de récolte</h3>
+<ul><li>Maximum 15 indépendants sur un même point.</li><li>Un groupe n’attaque qu’un seul type de point par jour et attend 2h après une tentative échouée.</li><li>Un seul groupe peut être missionné pour attaquer ou défendre un point.</li><li>Après avoir récupéré un point, récolte ou reste sur place 30 minutes minimum.</li><li>Le groupe en charge du point est responsable de la cohérence RP sur place.</li></ul>
+<p class='note'>Un groupe qui revendique un point doit mettre en place un système de taxe, contrôler activement la zone et protéger ceux qui paient.</p>
+<h3>Coma</h3>
+<ul><li>Après un coma sur un point illégal, tu n’y reviens qu’après 30 minutes minimum. Tout contournement est sanctionné.</li></ul>
+
+<h2 id='p7'>7 — Braquages & otages</h2>
+<h3>Règles générales</h3>
+<ul><li>Les braquages minute sans raison RP sont interdits, tout comme enchaîner les braquages (attendre des joueurs sur un point de go fast).</li><li>Les braquages moyens à gros ne se font pas en solo.</li><li>Il est interdit de braquer les points de départ des activités illégales ou les services publics (armes, soins, réparations gratuites), ou de passer un appel métier pour braquer.</li><li>Braquer en moto, quad, scooter, buggy ou hélicoptère est interdit. Les supersportives sont interdites pour les petits braquages.</li><li>Un braquage n’est jamais une victoire automatique : il laisse de vraies interactions avec les forces de l’ordre.</li></ul>
+<h3>Effectifs et cadences</h3>
+<div class='tw'><table><tr><th>Braquage</th><th>Braqueurs</th><th>Cadence</th><th>Attente LSPD</th></tr>
+<tr><td>Supérette / Armurerie</td><td>1 à 4</td><td>1 par heure</td><td>5 min</td></tr>
+<tr><td>ATM</td><td>—</td><td>—</td><td>2 min si réussi</td></tr>
+<tr><td>Banque / Fleeca</td><td>4 à 10</td><td>1 toutes les 12h</td><td>10 min</td></tr>
+<tr><td>Bijouterie</td><td>4 à 15</td><td>1 par jour</td><td>10 min</td></tr>
+<tr><td>Banque principale / Casino</td><td>10 à 15, crew officiel</td><td>Sous dossier</td><td>Selon scénario</td></tr></table></div>
+<p class='note'>Ces valeurs sont des bases : adapte-les aux scripts de Rysen FA. Dans tous les cas, 4 otages maximum par scène.</p>
+<h3>Prises d’otages</h3>
+<div class='box'>4 otages maximum</div>
+<ul><li>Toute prise d’otage a une raison RP cohérente, y compris pour un policier. Il faut au moins 3 braqueurs pour prendre un policier en otage.</li><li>Braquer un EMS est interdit sans accord du staff. Les faux otages (complices) sont interdits sans accord du staff.</li><li>Tuer un otage pour lui faire perdre la mémoire est interdit. Un joueur éliminé ne peut pas être pris en otage après réanimation (sauf sur point chaud).</li><li>Les otages participent à la scène : ce ne sont pas de simples objets de négociation.</li></ul>
+<h3>Rançons (maximum par tête)</h3>
+<div class='tw'><table><tr><td>Petit / Membre</td><td>50 000 $</td></tr><tr><td>Gradé</td><td>100 000 $</td></tr><tr><td>Lead</td><td>250 000 $</td></tr></table></div>
+<p class='note'>Les rançons restent fair-play. En guerre confirmée, elles peuvent monter raisonnablement. Une rançon abusive est sanctionnée.</p>
+
+<h2 id='p8'>8 — Combat & corps</h2>
+<ul><li>Il est interdit de prendre des hauteurs ou des positions avantageuses juste avant le combat.</li><li>Trasher, danser, provoquer un joueur à terre, ragdoll ou animations pendant un gunfight sont interdits.</li><li>Les couleurs de ton groupe sont obligatoires, celles du groupe adverse interdites.</li><li>Il est interdit de monter ou descendre d’un coffre une fois le gunfight engagé.</li></ul>
+<h3>Déplacement des corps</h3>
+<ul><li>Déplacer un corps pendant une fusillade est interdit, sauf pour un allié que tu emmènes à l’hôpital.</li><li>Les corps sont mis dans des lieux cohérents, jamais dans l’eau.</li></ul>
+<p class='warn'>Déplacer un corps pour faire disparaître une arme ou désavantager un joueur entraîne un ban de 14 jours, sans refund.</p>
+
+<h2 id='p9'>9 — Guerres</h2>
+<div class='box'>Validation staff obligatoire</div>
+<h3>Déclenchement</h3>
+<ul><li>Toute guerre officielle est validée par le staff avant son lancement : les chefs transmettent via le ticket prévu les groupes concernés, les motifs, le contexte RP et les objectifs.</li><li>Une guerre a une raison RP cohérente. Le trash, le manque de respect ou les couleurs ne sont jamais des raisons valables.</li><li>Plusieurs groupes ne s’unissent pas contre un seul. Une organisation peut missionner un gang, mais pas l’inverse, ni gang vers gang.</li></ul>
+<h3>Déroulement</h3>
+<ul><li>Maximum 2 Mort RP par jour. Toute Mort RP est définitive et assumée.</li><li>Le loot d’armes est interdit, même en guerre.</li><li>Privilégie les otages, négociations, pressions, renseignement et actions économiques avant les armes.</li><li>Un groupe en guerre va au bout du conflit et en assume les conséquences. Contourner les répercussions est interdit.</li><li>Le groupe qui prend l’ascendant propose une offre fair-play. Si l’adversaire refuse par ego, le staff peut intervenir (suppression du projet, conséquence RP).</li></ul>
+<h3>Interdiction du RC</h3>
+<ul><li>Recréer un personnage pour échapper aux conséquences d’une guerre est interdit.</li><li>Après une Mort RP, réintégrer le même groupe, directement ou indirectement, est interdit.</li></ul>
+
+<h2 id='p10'>10 — Armes, drogue & laboratoires</h2>
+<h3>Vente et cargaisons</h3>
+<ul><li>Les cargaisons de drogue passent par des rendez-vous entre groupes, pas par une course rapide en moto.</li><li>Seuls les véhicules de farm autorisés par le staff servent à la récolte et au traitement.</li><li>Vendre dans la zone d’un autre groupe peut avoir de lourdes conséquences RP.</li></ul>
+<h3>Armes</h3>
+<ul><li>Lors d’une attaque de cargaison, tu ne prends que 50 % des armes par catégorie (si la quantité est de 1, tu peux la prendre), uniquement à la sortie de la livraison.</li><li>REC obligatoire du début à la fin de toute attaque.</li><li>Un nouveau groupe a une première commande « safe » : 5 armes de poing maximum.</li><li>Un vendeur qui surprend un indépendant en train de vendre une arme l’avertit. En cas de récidive, rachat à -30 % du prix de construction.</li><li>Vente en liquide uniquement, jamais dans un QG officiel, ni en zone safe ou MassRP.</li><li>Pour attaquer un laboratoire d’armes, ticket Support obligatoire avec REC et localisation.</li></ul>
+<h3>Laboratoires</h3>
+<ul><li>3 labos maximum par groupe. Vente et location autorisées, alliances interdites.</li><li>Pendant l’attaque ou la défense : pas de véhicule, pas d’emotes, pas de trash sur les corps, pas de camping.</li><li>Pas de hauteur avant le combat (seules les montagnes sont autorisées). Retour sur zone interdit avant 15 minutes.</li><li>Les attaquants arrivent avec l’effectif engagé dès le départ : les vagues de push sont interdites.</li><li>Braquer dans un labo est non fair-play. Attendre à la sortie à 300 m minimum est autorisé.</li></ul>
+
+<h2 id='p11'>11 — Police & poursuites</h2>
+<ul><li>Fuir volontairement la police à la nage ou en hélicoptère est interdit, sauf accord du staff.</li><li>Tout comportement visant à désavantager abusivement la police est interdit.</li><li>Les arrestations sont respectées, le CopBait et les déconnexions pour éviter la police sont interdits.</li><li>Les informations obtenues HRP ne servent jamais à contourner une intervention.</li></ul>
+<h3>Plan pneu</h3>
+<ul><li>Uniquement après 10 minutes de poursuite et avec au moins 2 véhicules de police derrière toi.</li><li>Aucun plan ni offroad avant 10 minutes de poursuite.</li></ul>
+<p class='note'>Le plan pneu est un dernier recours. Tout abus peut mener à une mort RP ou à un ban.</p>
+
+<h2 id='p12'>12 — Convois & CvC</h2>
+<ul><li>Un convoi est diversifié : pas les mêmes véhicules partout.</li><li>Une seule moto par convoi, conduite raisonnable.</li><li>Monter ou descendre d’un coffre en convoi ou pendant un gunfight est interdit.</li></ul>
+<h3>CvC (convoi contre convoi)</h3>
+<ul><li>7 véhicules maximum pour une organisation, 8 pour un gang. Un seul véhicule 2 places, un SUV et un 4x4 maximum.</li><li>Interdits : bait en descendant sur le tapage, retake pose derrière le convoi adverse, face-à-face volontaire, 3e convoi parasite, plus d’un joueur sur la moto.</li><li>Kevlars : 10 maximum pour une organisation, 7 pour un gang. 6 armes automatiques maximum sur scène.</li></ul>
+
+<h2 id='p13'>13 — Sanctions & staff</h2>
+<div class='tw'><table><tr><th>Niveau</th><th>Sanction</th></tr>
+<tr><td>1</td><td>Rappel au règlement</td></tr><tr><td>2</td><td>Avertissement verbal ou écrit</td></tr><tr><td>3</td><td>Avertissement officiel</td></tr><tr><td>4</td><td>Retrait temporaire de responsabilités</td></tr><tr><td>5</td><td>Suspension temporaire</td></tr><tr><td>6</td><td>Wipe ou retrait d’une organisation</td></tr><tr><td>7</td><td>Dissolution d’une organisation</td></tr><tr><td>8</td><td>Bannissement temporaire ou définitif</td></tr></table></div>
+<ul><li>Les sanctions sont de plus en plus sévères et rapides. Une infraction grave peut justifier une sanction immédiate.</li><li>Un RP de mauvaise qualité répété peut mener à un blacklist de l’illégal allant jusqu’à 3 mois.</li><li>Une organisation peut être sanctionnée collectivement si ses responsables encouragent ou couvrent des infractions répétées. Une faute individuelle ne punit pas tous les membres.</li><li>Les décisions du staff sont respectées. Insultes, menaces et intimidation envers le staff sont interdites.</li><li>La direction peut modifier le règlement, suspendre un groupe, refuser un projet ou imposer une médiation. Toute modification est annoncée avant son entrée en vigueur.</li></ul>
+
+<h2 id='annexe'>Annexe — Charte du chef de groupe</h2>
+<p>Je soussigné(e), chef de groupe, reconnais avoir lu le règlement illégal de Rysen FA. Je m’engage à le respecter et à le faire respecter, à maintenir un RP de qualité, à respecter la limite de 15 membres et à faire valider toute guerre par le staff.</p>
+<div class='sig'><p>Nom du groupe :</p><p>Nom du chef :</p><p>Date :</p><p>Signature :</p></div>
+<h3>Paramètres officiels</h3>
+<div class='tw'><table><tr><td>Effectif maximal</td><td>15 membres</td></tr><tr><td>Otages</td><td>4 maximum par scène</td></tr><tr><td>Sommations</td><td>3 avant tout gunfight</td></tr><tr><td>Guerre</td><td>Validation staff obligatoire</td></tr></table></div>
+
+<footer>Rysen FA — Règlement illégal v4.0 — 30 novembre 2026</footer>
+<script>
+(function(){
+var m=document.querySelector('main');
+[].slice.call(m.querySelectorAll('h2')).forEach(function(h){
+var d=document.createElement('details');d.className='sec';d.open=true;
+var s=document.createElement('summary');s.innerHTML=h.innerHTML;
+var c=document.createElement('div');c.className='sb';
+h.parentNode.insertBefore(d,h);d.appendChild(s);
+var n=h.nextSibling;
+while(n&&!(n.nodeType===1&&(n.tagName==='H2'||n.tagName==='FOOTER'||n.tagName==='SCRIPT'))){var x=n.nextSibling;c.appendChild(n);n=x}
+d.appendChild(c);var id=h.id;h.remove();d.id=id;
+});
+var bar=document.createElement('div');bar.className='bar';
+bar.innerHTML=`<input id='q' type='search' placeholder='Rechercher une règle…'><button id='ex'>Tout déplier</button><button id='co'>Tout replier</button>`;
+m.insertBefore(bar,m.querySelector('nav'));
+var all=function(o){[].forEach.call(document.querySelectorAll('details.sec'),function(d){d.open=o})};
+document.getElementById('ex').onclick=function(){all(true)};
+document.getElementById('co').onclick=function(){all(false)};
+document.getElementById('q').oninput=function(){
+var q=this.value.toLowerCase().trim();
+[].forEach.call(document.querySelectorAll('.sb li,.sb p,.sb tr'),function(e){e.classList.toggle('hid',!!q&&e.textContent.toLowerCase().indexOf(q)<0)});
+if(q)all(true);
+};
+function op(){var t=document.getElementById(location.hash.slice(1));if(t&&t.tagName==='DETAILS')t.open=true}
+addEventListener('hashchange',op);op();
+})();
+</script>
+</main></body></html>
